@@ -1,0 +1,6 @@
+SECTOR ATLAS: CHANGELOG
+=======================
+
+1.0.0
+-----
+First release, for Starsector 0.98a and 0.98.5a.

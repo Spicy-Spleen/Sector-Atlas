@@ -1,2 +1,49 @@
-# Sector-Atlas
-Live GPS and save inspector for Starsector. A free Windows program for your second monitor.
+# Sector Atlas
+![Sector Atlas](pictures/banner.jpg)
+
+Live GPS and save inspector for Starsector. A free Windows program with two sides:
+- **Navigator** sits on your second monitor and follows your game by itself.
+- **Full map** reads your save and shows the whole sector: the best systems to live in, lost ships, ruins, big finds, and how good your map is. It is full spoilers, so it is up to you.
+
+![Your game on one monitor, Sector Atlas on the other](pictures/two_monitors.jpg)
+
+## Download
+Get it from the [Releases page](https://github.com/Spicy-Spleen/Sector-Atlas/releases). Pick the zip that matches your game:
+- `Sector-Atlas-1.0.0-for-Starsector-0.98.5a.zip`
+- `Sector-Atlas-1.0.0-for-Starsector-0.98a.zip`
+
+1. Unzip the `Sector Atlas` folder into your Starsector `mods` folder.
+2. Turn on Sector Atlas in the launcher and load your game.
+3. Open the Sector Atlas folder and start `Sector Atlas.exe`.
+
+It needs Windows, and Microsoft Edge or Google Chrome, which it uses to draw its window. Windows may warn you the first time, because the program is new and not signed.
+
+## Good to know
+- It never changes your saves, your game or your other mods.
+- It does not use the internet.
+- Add it to a running game, or remove it, at any time.
+- No other mod is required. With [Warden Protocol](https://github.com/Spicy-Spleen/Warden-Protocol), one of its AI cores can be your talking navigator.
+
+| ![A strong fleet is after you](pictures/danger.jpg) | ![What a derelict ship is worth](pictures/derelict.jpg) |
+|:---:|:---:|
+| A strong fleet is after you | What a derelict ship is worth |
+
+| ![The best home systems in your sector](pictures/full_map.jpg) | ![How good your map is](pictures/map_rating.jpg) |
+|:---:|:---:|
+| The best home systems in your sector | How good your map is |
+
+## Source code
+Everything is in the `source` folder. The program is written in Go with no outside libraries:
+
+`GOOS=windows GOARCH=amd64 go build -ldflags "-H windowsgui -s -w" -o "Sector Atlas.exe" .`
+
+`source/link` is the helper mod in Java. It tells the program what is happening in your game. Its source is also in each zip.
+
+## Permissions
+- Code: free to use in your own project, with credit.
+- Voices: please ask first.
+- Fonts: Exo 2 and Orbitron, SIL Open Font License.
+
+Idea and design by Spicy Spleen. Most of the code was written with Claude, an AI. The voices and the alarm sound were made with ElevenLabs.
+
+A free fan project. Not made or endorsed by Fractal Softworks. The game's own pictures and sounds are read from your copy and are not in the download.

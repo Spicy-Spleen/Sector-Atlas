@@ -1,0 +1,11 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Spicy-Spleen/Sector-Atlas/main/sector_atlas_098a.version",
+  "modName": "Sector Atlas",
+  "modVersion": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "starsectorVersion": "0.98a",
+  "directDownloadURL": "https://github.com/Spicy-Spleen/Sector-Atlas/releases/download/v1.0.0/Sector-Atlas-1.0.0-for-Starsector-0.98a.zip"
+}

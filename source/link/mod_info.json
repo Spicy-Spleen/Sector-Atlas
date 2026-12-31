@@ -1,0 +1,11 @@
+{
+  "id": "sector_atlas_link",
+  "name": "Sector Atlas",
+  "author": "Spicy Spleen",
+  "version": "1.39.0",
+  "utility": "true",
+  "description": "Tells the Sector Atlas program where your fleet is, how much fuel it has and how long its supplies last, which enemies your sensors can see or your Intel is following, where you are docked, what the bar has to offer, what is in your hold, which ships you can recover, and what ports in reach pay for it, which part of the sector map you are looking at, and which Warden Protocol core captains one of your ships, once a second, so its Navigator can follow you. It also counts the kills of each of your ships, in a file of its own. It changes nothing in the game and stores nothing in your save, so you can turn it off at any time.",
+  "gameVersion": "0.98a-RC7",
+  "modPlugin": "sectoratlas.LinkPlugin",
+  "jars": ["jars/sector_atlas_link_1390.jar"]
+}
