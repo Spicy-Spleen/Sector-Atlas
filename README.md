@@ -20,9 +20,27 @@ Also on [Nexus Mods](https://www.nexusmods.com/starsector/mods/180). Questions a
 
 1. Unzip the `Sector Atlas` folder into your Starsector `mods` folder.
 2. Turn on Sector Atlas in the launcher and load your game.
-3. Open the Sector Atlas folder and start `Sector Atlas.exe`.
+3. Open the Sector Atlas folder in your mods folder and run `Sector Atlas.exe`.
+
+**The app does not start by itself. You have to run `Sector Atlas.exe`.**
 
 It needs Windows, and Microsoft Edge or Google Chrome, which it uses to draw its window. Windows may warn you the first time, because the program is new and not signed.
+
+## FAQ
+**Do I have to start it myself?**
+Yes. Turning on the mod does not open the app. Go to your Starsector folder, open mods, then Sector Atlas, and run Sector Atlas.exe.
+
+**Does the mod have to be on too?**
+Yes, for the live navigator. The mod tells the app what is happening in your game. The Full map only needs your save.
+
+**Can I move the exe somewhere else?**
+Better not. It finds your game and the voice lines from where it sits. Make a shortcut instead: right-click Sector Atlas.exe, choose Send to, then Desktop.
+
+**Do I start the game or the app first?**
+Either one. It connects once a save is loaded.
+
+**Why does Windows or my antivirus warn me?**
+It is a new program and it is not signed. The full source code is on GitHub, so you can check it or build it yourself.
 
 ## Good to know
 - It never changes your saves, your game or your other mods.
