@@ -7,10 +7,16 @@ Live GPS and save inspector for Starsector. A free Windows program with two side
 
 ![Your game on one monitor, Sector Atlas on the other](pictures/two_monitors.jpg)
 
+[![Watch the video](https://img.youtube.com/vi/tm1NqBkCY-A/hqdefault.jpg)](https://youtu.be/tm1NqBkCY-A)
+
+[Watch the video (51 seconds)](https://youtu.be/tm1NqBkCY-A)
+
 ## Download
 Get it from the [Releases page](https://github.com/Spicy-Spleen/Sector-Atlas/releases). Pick the zip that matches your game:
 - `Sector-Atlas-1.0.0-for-Starsector-0.98.5a.zip`
 - `Sector-Atlas-1.0.0-for-Starsector-0.98a.zip`
+
+Also on [Nexus Mods](https://www.nexusmods.com/starsector/mods/180). Questions and bug reports: [forum topic](https://fractalsoftworks.com/forum/index.php?topic=37057.0).
 
 1. Unzip the `Sector Atlas` folder into your Starsector `mods` folder.
 2. Turn on Sector Atlas in the launcher and load your game.
